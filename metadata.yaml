@@ -1,0 +1,5 @@
+homepage: 'https://stape.io/'
+documentation: 'https://github.com/stape-io/channel-grouping-variable'
+versions:
+  - sha: 286809bf4653d7f6d8ce0129e6fdd170bf3f6f8a
+    changeNotes: Initial release.
